@@ -1,1 +1,1 @@
-# -studio
+# lumfram-studio
